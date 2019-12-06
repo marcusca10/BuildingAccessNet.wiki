@@ -35,7 +35,27 @@ Enter the Identifier you chose into the **Realm** field of the SSO settings in t
 * Reply URL (Assertion Consumer Service URL): From the SSO configuration page of the Building Access Net app, copy the **CallbackPath** value into the field for **Reply URL (Assertion Consumer Service URL)** within the SSO configuration page named Basic SAML Configuration in Azure AD.
 * Sign on URL: Within the Basic SAML Configuration in Azure AD tab, also enter the **Sign on URL**. You can find the required value in once you **Log Off** from the Building Access Net application and click on **Log In**.
 5. Click on **Save**, and close the Basic SAML Configuration tab.
-6. From the SAML Signing Certificate section in the SSO's configuration page, copy the **App Federation Metadata Url**.
-7. Paste the **App Federation Metadata Url** into the field **MetadataAddress** of the application's SSO properties.
-8. Enter the name of your tenant into the field **Caption** within the application's SSO properties.
-9. 
+
+5. In the application's SSO configuration page, enter the following values for:
+* MetadataAddress: From the SAML Signing Certificate section in the SSO's configuration page, copy the **App Federation Metadata Url**. Paste the **App Federation Metadata Url** into the field **MetadataAddress** of the application's SSO properties.
+* Enter the name of your tenant into the field **Caption** within the application's SSO properties.
+6. Click on **Save**. You will be redirected to the **Tenant overview page**, where you can see that SSO is now configured for your tenant.
+
+SSO is now configured.
+
+### User Provisioning
+As of November 2019, automatic user provisioning is not yet supported, thus, please perform the following actions to provision a user for the Building Access Net app:
+1. **Logon** to the **Building Access Net app** with your **break glass account**.
+2. Click on **Users**.
+3. Select **New User**. Add a user in the Building Access app which you would like to have access to the application (via SSO).
+4. Make sure, that the user you just provisioned within the Building Access app, was added as a user when assigning Users & Groups.
+
+## Testing
+To test, if single sign-on is working as expected, perform the following:
+1. Open an in-private browser window and type: https://myapplications.microsoft.com
+2. Login with the user you provisioned within Users and Groups in Azure AD, as well as in the application. 
+3. You should now see the Building Access app in your applications overview.
+4. Click on the Building Access app.
+5. Enter the email address of the user and see the SSO magic happen. :)
+
+
