@@ -10,7 +10,8 @@ To start the integration of the application with Azure Active Directory (AD), yo
 4. Click on **Create your own application**, input a **name**, and select **Integrate any other application you don't find in the gallery**. Click **Create**.
 5. You will automatically be redirected to the application's overview page.
 
-## To make SSO work, several steps have to be taken. 
+## Configure Enterprise application
+To make SSO work, several steps have to be taken. 
 1. Users & Groups must be assigned.
 2. SSO must be configured.
 3. Users must be provisioned within the Building Access Net app.
@@ -35,11 +36,10 @@ Enter the Identifier you chose into the **Realm** field of the SSO settings in t
 * Reply URL (Assertion Consumer Service URL): From the SSO configuration page of the Building Access Net app, copy the **CallbackPath** value into the field for **Reply URL (Assertion Consumer Service URL)** within the SSO configuration page named Basic SAML Configuration in Azure AD.
 * Sign on URL: Within the Basic SAML Configuration in Azure AD tab, also enter the **Sign on URL**. You can find the required value in once you **Log Off** from the Building Access Net application and click on **Log In**.
 5. Click on **Save**, and close the Basic SAML Configuration tab.
-
-5. In the application's SSO configuration page, enter the following values for:
+6. In the application's SSO configuration page, enter the following values for:
 * MetadataAddress: From the SAML Signing Certificate section in the SSO's configuration page, copy the **App Federation Metadata Url**. Paste the **App Federation Metadata Url** into the field **MetadataAddress** of the application's SSO properties.
 * Enter the name of your tenant into the field **Caption** within the application's SSO properties.
-6. Click on **Save**. You will be redirected to the **Tenant overview page**, where you can see that SSO is now configured for your tenant.
+7. Click on **Save**. You will be redirected to the **Tenant overview page**, where you can see that SSO is now configured for your tenant.
 
 SSO is now configured.
 
@@ -57,5 +57,3 @@ To test, if single sign-on is working as expected, perform the following:
 3. You should now see the Building Access app in your applications overview.
 4. Click on the Building Access app.
 5. Enter the email address of the user and see the SSO magic happen. :)
-
-
