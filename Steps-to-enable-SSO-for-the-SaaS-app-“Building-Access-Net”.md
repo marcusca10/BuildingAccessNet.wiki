@@ -7,6 +7,7 @@ To start the integration of the application with Azure Active Directory (AD), yo
 1. Navigate to **portal.azure.com** and logon.
 2. Select **Enterprise applications**.
 3. Within Enterprise Applications, select **New application**.
+![](https://microsofteur-my.sharepoint.com/:i:/r/personal/juhandel_microsoft_com/Documents/GTP/Building%20Access%20App/01_BA.jpg?csf=1&e=YU8yl3)
 4. Click on **Create your own application**, input a **name**, and select **Integrate any other application you don't find in the gallery**. Click **Create**.
 5. You will automatically be redirected to the application's overview page.
 
