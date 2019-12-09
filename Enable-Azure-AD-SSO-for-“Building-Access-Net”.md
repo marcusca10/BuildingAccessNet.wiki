@@ -20,11 +20,15 @@ To make SSO work, several steps have to be taken.
 All steps are explained in detail below.
 
 ### Assign Users & Groups
-Select **Users and Group** in the menu on the left and click **New User**. There, select the user(s)/group(s) you would like to have access to the application. After selecting the group, click **Assign** at the bottom of this blade.
-
+Select **Users and Group** in the menu on the left and click **New User**. There, select the user(s)/group(s) you would like to have access to the application. 
+![](images/azuread-sso3.png)
+After selecting the group, click **Assign** at the bottom of this blade.
+![](images/azuread-sso4.png)
 ### Configure SSO
 1. In the menu on the left, select **Single sign-on** and click on **SAML**.
+![](images/azuread-sso5.png)
 2. Configure the app for single sign-on in the respective menu blade. For this, start with the first box (Basic SAML Configuration) and click on the **icon for edit**.
+![](images/azuread-sso6.png)
 3. To get the data for configuring single sign-on in Azure AD, open a new browser tab and go to the application’s administration page. 
 * **Logon** with the previously set up **break-glass account**.
 * Go to the **application administration** page within the application.
