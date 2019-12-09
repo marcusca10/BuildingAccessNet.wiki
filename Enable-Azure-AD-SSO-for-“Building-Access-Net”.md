@@ -33,6 +33,7 @@ After selecting the group, click **Assign** at the bottom of this blade.
 * **Logon** with the previously set up **break-glass account**.
 * Go to the **application administration** page within the application.
 * Select **SSO** and click on **Edit**.
+![](images/azuread-sso7.png)
 
 Make sure that the configuration data is the same in both, SSO settings in the application as in Azure AD. 
 
@@ -54,6 +55,7 @@ As of November 2019, automatic user provisioning is not yet supported, thus, ple
 1. **Logon** to the **Building Access Net app** with your **break glass account**.
 2. Click on **Users**.
 3. Select **New User**. Add a user in the Building Access app which you would like to have access to the application (via SSO).
+![](images/azuread-sso9.png)
 4. Make sure, that the user you just provisioned within the Building Access app, was added as a user when assigning Users & Groups.
 
 ## Testing
