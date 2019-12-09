@@ -45,6 +45,7 @@ Enter the Identifier you chose into the **Realm** field of the SSO settings in t
 5. Click on **Save**, and close the Basic SAML Configuration tab.
 6. In the application's SSO configuration page, enter the following values for:
 * MetadataAddress: From the SAML Signing Certificate section in the SSO's configuration page, copy the **App Federation Metadata Url**. Paste the **App Federation Metadata Url** into the field **MetadataAddress** of the application's SSO properties.
+![](images/azuread-sso9.png)
 * Enter the name of your tenant into the field **Caption** within the application's SSO properties.
 7. Click on **Save**. You will be redirected to the **Tenant overview page**, where you can see that SSO is now configured for your tenant.
 
@@ -55,12 +56,13 @@ As of November 2019, automatic user provisioning is not yet supported, thus, ple
 1. **Logon** to the **Building Access Net app** with your **break glass account**.
 2. Click on **Users**.
 3. Select **New User**. Add a user in the Building Access app which you would like to have access to the application (via SSO).
-![](images/azuread-sso9.png)
+![](images/azuread-sso10.png)
 4. Make sure, that the user you just provisioned within the Building Access app, was added as a user when assigning Users & Groups.
 
 ## Testing
 To test, if single sign-on is working as expected, perform the following:
 1. Open an in-private browser window and type: https://myapplications.microsoft.com
+![](images/azuread-sso11.png)
 2. Login with the user you provisioned within Users and Groups in Azure AD, as well as in the application. 
 3. You should now see the Building Access app in your applications overview.
 4. Click on the Building Access app.
